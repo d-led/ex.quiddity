@@ -42,7 +42,7 @@ jobs:
       # The engine is a Rust NIF compiled when the dependency is compiled, so
       # `mix docs` — which compiles the tree — wants a toolchain.
       - uses: dtolnay/rust-toolchain@stable
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             deps
@@ -55,8 +55,8 @@ jobs:
       - run: mix docs
         env:
           MIX_ENV: dev
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: doc
 
@@ -68,4 +68,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

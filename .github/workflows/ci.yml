@@ -50,7 +50,7 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: native/brep_nif
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             deps
@@ -79,7 +79,7 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: native/brep_nif
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             deps
@@ -104,7 +104,7 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: native/brep_nif
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             deps
