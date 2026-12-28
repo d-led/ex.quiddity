@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4
+
+Dependencies brought up to date: `ex_doc` 0.40.5 and the `brep_nif` crate's
+lockfile; the CI actions are at their current majors. No API change.
+
 ## 0.1.3
 
 The documentation a caller reads, separated from the documentation a maintainer

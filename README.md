@@ -42,7 +42,7 @@ face it landed on — not a depth buffer's approximation of it.
 
 ```elixir
 def deps do
-  [{:ex_quiddity, "~> 0.1.3"}]
+  [{:ex_quiddity, "~> 0.1.4"}]
 end
 ```
 
